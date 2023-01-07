@@ -1,4 +1,4 @@
-package workspace.ma29.dogemMatmid.Writer.Formatter.Formats;
+package workspace.dogemMatmid.Writer.Formatter.Formats;
 
 import com.fasterxml.jackson.dataformat.xml.annotation.JacksonXmlElementWrapper;
 import com.fasterxml.jackson.dataformat.xml.annotation.JacksonXmlProperty;

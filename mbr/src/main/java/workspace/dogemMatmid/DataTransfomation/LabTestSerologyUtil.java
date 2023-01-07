@@ -1,6 +1,6 @@
-package workspace.ma29.dogemMatmid.DataTransfomation;
+package workspace.dogemMatmid.DataTransfomation;
 
-import workspace.ma29.dogemMatmid.DataStructures.LabTestSerology;
+import workspace.dogemMatmid.DataStructures.LabTestSerology;
 
 import java.util.ArrayList;
 import java.util.HashMap;

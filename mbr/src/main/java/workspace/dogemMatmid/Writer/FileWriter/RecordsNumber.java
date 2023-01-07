@@ -1,4 +1,4 @@
-package workspace.ma29.dogemMatmid.Writer.FileWriter;
+package workspace.dogemMatmid.Writer.FileWriter;
 
 public interface RecordsNumber {
     public int getRecordsNumber();

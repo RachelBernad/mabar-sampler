@@ -1,6 +1,6 @@
-package workspace.ma29.dogemMatmid.Writer.db;
+package workspace.dogemMatmid.Writer.db;
 
-import workspace.ma29.dogemMatmid.DataStructures.Data;
+import workspace.dogemMatmid.DataStructures.Data;
 
 import java.util.ArrayList;
 import java.util.Date;

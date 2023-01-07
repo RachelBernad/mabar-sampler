@@ -1,6 +1,6 @@
-package workspace.ma29.dogemMatmid.Writer.Formatter;
+package workspace.dogemMatmid.Writer.Formatter;
 
-import workspace.ma29.dogemMatmid.Writer.Formatter.Formats.LabTestXmlFormat;
+import workspace.dogemMatmid.Writer.Formatter.Formats.LabTestXmlFormat;
 
 public class LabTestXmlFormatter extends Formatter<LabTestXmlFormat>{
     @Override

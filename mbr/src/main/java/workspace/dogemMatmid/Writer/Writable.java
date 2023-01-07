@@ -1,4 +1,4 @@
-package workspace.ma29.dogemMatmid.Writer;
+package workspace.dogemMatmid.Writer;
 
 public interface Writable {
     public void write();

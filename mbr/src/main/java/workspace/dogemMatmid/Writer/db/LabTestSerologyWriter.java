@@ -1,7 +1,7 @@
-package workspace.ma29.dogemMatmid.Writer.db;
+package workspace.dogemMatmid.Writer.db;
 
-import workspace.ma29.dogemMatmid.DataStructures.Data;
-import workspace.ma29.dogemMatmid.DataStructures.LabTestSerology;
+import workspace.dogemMatmid.DataStructures.Data;
+import workspace.dogemMatmid.DataStructures.LabTestSerology;
 
 import java.sql.Date;
 import java.sql.SQLException;

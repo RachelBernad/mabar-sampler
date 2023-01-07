@@ -1,8 +1,8 @@
-package workspace.ma29.dogemMatmid.Writer.json;
+package workspace.dogemMatmid.Writer.json;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import workspace.ma29.dogemMatmid.Writer.Formatter.Formats.BaseFormat;
-import workspace.ma29.dogemMatmid.Writer.Formatter.Formats.JsonFormat;
-import workspace.ma29.dogemMatmid.Writer.FileWriter.NumberRecordsFileWriter;
+import workspace.dogemMatmid.Writer.Formatter.Formats.BaseFormat;
+import workspace.dogemMatmid.Writer.Formatter.Formats.JsonFormat;
+import workspace.dogemMatmid.Writer.FileWriter.NumberRecordsFileWriter;
 
 import java.util.ArrayList;
 
