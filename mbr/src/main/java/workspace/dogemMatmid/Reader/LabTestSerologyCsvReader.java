@@ -1,7 +1,7 @@
-package workspace.ma29.dogemMatmid.Reader;
+package workspace.dogemMatmid.Reader;
 
 import org.apache.commons.csv.CSVRecord;
-import workspace.ma29.dogemMatmid.DataStructures.LabTestSerology;
+import workspace.dogemMatmid.DataStructures.LabTestSerology;
 
 public class LabTestSerologyCsvReader extends CsvReader<LabTestSerology> {
 

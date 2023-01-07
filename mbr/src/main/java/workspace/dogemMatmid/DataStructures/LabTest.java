@@ -1,4 +1,4 @@
-package workspace.ma29.dogemMatmid.DataStructures;
+package workspace.dogemMatmid.DataStructures;
 
 import health_care_provider.HealthCareInfoProvider;
 import health_care_provider.models.PersonInsured;

@@ -1,4 +1,4 @@
-package workspace.ma29.dogemMatmid.Reader;
+package workspace.dogemMatmid.Reader;
 
 import java.io.FileNotFoundException;
 

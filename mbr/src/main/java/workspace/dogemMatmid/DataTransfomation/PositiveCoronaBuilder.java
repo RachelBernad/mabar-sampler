@@ -1,9 +1,9 @@
-package workspace.ma29.dogemMatmid.DataTransfomation;
+package workspace.dogemMatmid.DataTransfomation;
 
-import workspace.ma29.dogemMatmid.DataStructures.Data;
-import workspace.ma29.dogemMatmid.DataStructures.LabTest;
-import workspace.ma29.dogemMatmid.DataStructures.PositivePerson;
-import workspace.ma29.dogemMatmid.DataStructures.Report;
+import workspace.dogemMatmid.DataStructures.Data;
+import workspace.dogemMatmid.DataStructures.LabTest;
+import workspace.dogemMatmid.DataStructures.PositivePerson;
+import workspace.dogemMatmid.DataStructures.Report;
 
 import java.util.ArrayList;
 

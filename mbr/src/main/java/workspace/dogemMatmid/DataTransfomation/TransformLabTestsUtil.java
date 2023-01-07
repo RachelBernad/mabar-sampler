@@ -1,6 +1,6 @@
-package workspace.ma29.dogemMatmid.DataTransfomation;
+package workspace.dogemMatmid.DataTransfomation;
 
-import workspace.ma29.dogemMatmid.DataStructures.LabTest;
+import workspace.dogemMatmid.DataStructures.LabTest;
 
 import java.util.ArrayList;
 

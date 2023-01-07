@@ -1,7 +1,7 @@
-package workspace.ma29.dogemMatmid.Writer.db;
+package workspace.dogemMatmid.Writer.db;
 
-import workspace.ma29.dogemMatmid.DataStructures.Data;
-import workspace.ma29.dogemMatmid.Writer.Writer;
+import workspace.dogemMatmid.DataStructures.Data;
+import workspace.dogemMatmid.Writer.Writer;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

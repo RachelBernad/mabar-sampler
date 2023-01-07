@@ -1,19 +1,19 @@
-package workspace.ma29.dogemMatmid;
+package workspace.dogemMatmid;
 
-import workspace.ma29.dogemMatmid.DataStructures.LabTest;
-import workspace.ma29.dogemMatmid.DataStructures.LabTestSerology;
-import workspace.ma29.dogemMatmid.DataStructures.PositivePerson;
-import workspace.ma29.dogemMatmid.DataStructures.Report;
-import workspace.ma29.dogemMatmid.DataTransfomation.LabTestSerologyUtil;
-import workspace.ma29.dogemMatmid.DataTransfomation.PositiveCoronaBuilder;
-import workspace.ma29.dogemMatmid.DataTransfomation.TransformLabTestsUtil;
-import workspace.ma29.dogemMatmid.Reader.LabTestSerologyCsvReader;
-import workspace.ma29.dogemMatmid.Reader.LabTestsCsvReader;
-import workspace.ma29.dogemMatmid.Reader.ReportsCsvReader;
-import workspace.ma29.dogemMatmid.Writer.Formatter.LabTestXmlFormatter;
-import workspace.ma29.dogemMatmid.Writer.db.LabTestSerologyWriter;
-import workspace.ma29.dogemMatmid.Writer.json.JsonFileSizeWriter;
-import workspace.ma29.dogemMatmid.Writer.xml.XmlNumberRecordsWriter;
+import workspace.dogemMatmid.DataStructures.LabTest;
+import workspace.dogemMatmid.DataStructures.LabTestSerology;
+import workspace.dogemMatmid.DataStructures.PositivePerson;
+import workspace.dogemMatmid.DataStructures.Report;
+import workspace.dogemMatmid.DataTransfomation.LabTestSerologyUtil;
+import workspace.dogemMatmid.DataTransfomation.PositiveCoronaBuilder;
+import workspace.dogemMatmid.DataTransfomation.TransformLabTestsUtil;
+import workspace.dogemMatmid.Reader.LabTestSerologyCsvReader;
+import workspace.dogemMatmid.Reader.LabTestsCsvReader;
+import workspace.dogemMatmid.Reader.ReportsCsvReader;
+import workspace.dogemMatmid.Writer.Formatter.LabTestXmlFormatter;
+import workspace.dogemMatmid.Writer.db.LabTestSerologyWriter;
+import workspace.dogemMatmid.Writer.json.JsonFileSizeWriter;
+import workspace.dogemMatmid.Writer.xml.XmlNumberRecordsWriter;
 
 import java.util.ArrayList;
 

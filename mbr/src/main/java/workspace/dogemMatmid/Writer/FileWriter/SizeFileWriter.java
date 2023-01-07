@@ -1,8 +1,8 @@
-package workspace.ma29.dogemMatmid.Writer.FileWriter;
+package workspace.dogemMatmid.Writer.FileWriter;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import workspace.ma29.dogemMatmid.Writer.FileWriter.FileWriter;
+import workspace.dogemMatmid.Writer.FileWriter.FileWriter;
 
 import java.util.ArrayList;
 

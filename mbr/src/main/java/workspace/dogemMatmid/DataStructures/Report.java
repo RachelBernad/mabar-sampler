@@ -1,4 +1,4 @@
-package workspace.ma29.dogemMatmid.DataStructures;
+package workspace.dogemMatmid.DataStructures;
 
 public class Report extends Data{
     private String mdaCODE;

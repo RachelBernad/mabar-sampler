@@ -1,8 +1,8 @@
-package workspace.ma29.dogemMatmid.Writer.FileWriter;
+package workspace.dogemMatmid.Writer.FileWriter;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import workspace.ma29.dogemMatmid.Writer.Formatter.Formats.BaseFormat;
-import workspace.ma29.dogemMatmid.Writer.Writer;
+import workspace.dogemMatmid.Writer.Formatter.Formats.BaseFormat;
+import workspace.dogemMatmid.Writer.Writer;
 
 import java.io.IOException;
 import java.util.ArrayList;

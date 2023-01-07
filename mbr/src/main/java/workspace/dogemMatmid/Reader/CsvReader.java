@@ -1,7 +1,7 @@
-package workspace.ma29.dogemMatmid.Reader;
+package workspace.dogemMatmid.Reader;
 import org.apache.commons.csv.CSVParser;
 import org.apache.commons.csv.CSVRecord;
-import workspace.ma29.dogemMatmid.DataStructures.Data;
+import workspace.dogemMatmid.DataStructures.Data;
 import org.apache.commons.csv.CSVFormat;
 
 import java.io.IOException;

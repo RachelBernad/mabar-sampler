@@ -1,6 +1,6 @@
-package workspace.ma29.dogemMatmid.Reader;
+package workspace.dogemMatmid.Reader;
 
-import workspace.ma29.dogemMatmid.DataStructures.Report;
+import workspace.dogemMatmid.DataStructures.Report;
 import org.apache.commons.csv.CSVRecord;
 
 public class ReportsCsvReader extends CsvReader<Report> {
