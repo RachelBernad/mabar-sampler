@@ -1,47 +1,24 @@
 package workspace.dogemMatmid;
 
-import workspace.dogemMatmid.DataStructures.LabTest;
-import workspace.dogemMatmid.DataStructures.LabTestSerology;
-import workspace.dogemMatmid.DataStructures.PositivePerson;
-import workspace.dogemMatmid.DataStructures.Report;
-import workspace.dogemMatmid.DataTransfomation.LabTestSerologyUtil;
-import workspace.dogemMatmid.DataTransfomation.PositiveCoronaBuilder;
-import workspace.dogemMatmid.DataTransfomation.TransformLabTestsUtil;
-import workspace.dogemMatmid.Reader.LabTestSerologyCsvReader;
-import workspace.dogemMatmid.Reader.LabTestsCsvReader;
-import workspace.dogemMatmid.Reader.ReportsCsvReader;
-import workspace.dogemMatmid.Writer.Formatter.LabTestXmlFormatter;
-import workspace.dogemMatmid.Writer.db.LabTestSerologyWriter;
-import workspace.dogemMatmid.Writer.json.JsonFileSizeWriter;
-import workspace.dogemMatmid.Writer.xml.XmlNumberRecordsWriter;
+import workspace.dogemMatmid.Core.PipelineManager;
+import workspace.dogemMatmid.Core.models.LabTest;
+import workspace.dogemMatmid.Core.models.PositivePerson;
+import workspace.dogemMatmid.Core.models.MadaReport;
+import workspace.dogemMatmid.Core.Mappers.PositiveCoronaBuilder;
+import workspace.dogemMatmid.Core.Mappers.TransformLabTestsUtil;
+import workspace.dogemMatmid.DAL.Reader.LabTestsCsvReader;
+import workspace.dogemMatmid.DAL.Reader.ReportsCsvReader;
+import workspace.dogemMatmid.Core.Formatter.LabTestXmlFormatter;
+import workspace.dogemMatmid.DAL.Writer.json.JsonFileSizeWriter;
+import workspace.dogemMatmid.DAL.Writer.xml.XmlNumberRecordsWriter;
 
 import java.util.ArrayList;
 
 
 public class Main {
     public static void main(String[] args) {
-        ReportsCsvReader c1 = new ReportsCsvReader("src/main/resources/MadaReports.csv");
-        LabTestsCsvReader c2 = new LabTestsCsvReader("src/main/resources/LabTests.csv");
-        ArrayList<Report> reports =  c1.read();
-        ArrayList<LabTest> labTests =  c2.read();
-        TransformLabTestsUtil labTestsUtil = new TransformLabTestsUtil();
-        labTestsUtil.addHealthData(labTests);
-
-        ArrayList<PositivePerson> positivePeople = new PositiveCoronaBuilder().build(labTests,reports);
-
-        XmlNumberRecordsWriter j = new XmlNumberRecordsWriter(labTests, "C:\\Users\\user\\Desktop\\Code\\Data\\labTests\\file", 100,new LabTestXmlFormatter());
-        JsonFileSizeWriter j2 = new JsonFileSizeWriter(positivePeople, "C:\\Users\\user\\Desktop\\Code\\Data\\positive_corona_people\\file",  0.05);
-        j.write();
-        j2.write();
-
-
-//        LabTestSerologyCsvReader c3 = new LabTestSerologyCsvReader("src/main/resources/Serology.csv");
-//        ArrayList<LabTestSerology> labTestSerologies = c3.read();
-//        System.out.println(labTestSerologies.size());
-//
-//        LabTestSerologyUtil u = new LabTestSerologyUtil();
-//        u.updateKits(labTestSerologies);
-//        LabTestSerologyWriter dbWriter = new LabTestSerologyWriter(labTestSerologies);
-
+        PipelineManager pipelineManager = new PipelineManager();
+        pipelineManager.Build();
+        pipelineManager.Run(null);
     }
 }
