@@ -30,7 +30,7 @@ public class PipelineManager {
         this.madaReportsProvider = new MadaReportsProvider(sqlProvider);
     }
 
-    public void Run(String cancellationToken) throws IOException {
+    public void Run(String cancellationToken) {
         final Timer timer = new Timer();
 // Note that timer has been declared final, to allow use in anon. class below
         timer.schedule(new TimerTask() {
@@ -48,8 +48,12 @@ public class PipelineManager {
 
                                ArrayList<PositivePerson> positivePeople = new PositiveCoronaBuilder().build(labTest, madaReportList);
 
-                               elasticWriter.write(positivePeople, "positive-people");
-                               elasticWriter.write(labTest, "lab-tests");
+                               try {
+                                   elasticWriter.write(positivePeople, "positive-people");
+                                   elasticWriter.write(labTest, "lab-tests");
+                               } catch (IOException e) {
+                                   throw new RuntimeException(e);
+                               }
                            }
 
 
