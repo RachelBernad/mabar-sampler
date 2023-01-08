@@ -24,7 +24,7 @@ public class PipelineManager {
     }
 
     public void Build() {
-        //elasticWriter = New Elastic
+        elasticWriter = new ElasticWriter();
         SqlProvider sqlProvider = new SqlProvider();
         this.labTestProvider = new LabTestProvider(sqlProvider);
         this.madaReportsProvider = new MadaReportsProvider(sqlProvider);
